@@ -1,1 +1,20 @@
 @import 'tailwindcss';
+
+/* Force generate custom classes */
+
+.h-\[860px\] {
+    height: 860px;
+}
+
+.h-\[48px\] {
+    height: 48px;
+}
+
+.pb-\[20px\] {
+    padding-bottom: 20px;
+}
+
+.py-\[10px\] {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}

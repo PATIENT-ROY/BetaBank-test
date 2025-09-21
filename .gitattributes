@@ -9,3 +9,9 @@
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
+
+cp .env.example .env
+composer install
+npm install
+npm run build
+php artisan serve
