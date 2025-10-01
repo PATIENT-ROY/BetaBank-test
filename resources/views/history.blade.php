@@ -3,8 +3,8 @@
 @section('title', 'История — BetaBank')
 
 @section('content')
-<section class="bg-white shadow-sm ring-1 ring-slate-200/60 rounded-2xl overflow-hidden history-section">
-    <header class="px-[30px] pt-8 border-b border-slate-200">
+<section class="bg-white py-5 shadow-sm ring-1 ring-slate-200/60 rounded-2xl overflow-hidden history-section">
+    <header class="px-[30px] border-b border-slate-200">
         <h1 class="text-2xl font-semibold">История</h1>
         <div class="mt-8 mb-2 grid grid-cols-12 text-slate-500 text-sm font-medium">
             <div class="col-span-3">Валюта</div>

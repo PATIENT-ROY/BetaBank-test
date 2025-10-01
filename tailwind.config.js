@@ -5,4 +5,8 @@ export default {
         "./resources/**/*.js",
         "./resources/**/*.vue",
     ],
+    theme: {
+        extend: {},
+    },
+    plugins: [],
 }
